@@ -7,8 +7,8 @@ int main(void){
     char z;
 
 
-    scanf("%d", &w); /* lê inteiro e guarda em x */
-    scanf("%lf", &x); /* lê real e guarda em y */ 
+    scanf("%d", &w); /* lê inteiro e guarda em w */
+    scanf("%lf", &x); /* lê real e guarda em x */ 
     scanf("%f", &y);  /* lê real e guarda em y */
     scanf(" %c", &z); /* lê caracter e guarda em z */ 
     // " %c" manda o scanf pular espaço ou quebra de linha
